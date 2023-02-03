@@ -1,0 +1,13 @@
+<body>
+<head>
+<h1>Francella's Life</h1>
+</head>
+<div id="intro">
+<h2>About me</h2>
+<p>Okay, i´m gonna say my introduction that i always do in english class, because idk what to say hahaha <br>
+Hello, well, i was born in august 6th in <b>Managua, Nicaragua.</b><br>
+I´m <em>leo</em>, the best sign.<br></p>
+<h2>My childhood</h2>
+<p>Well, idk man, i think it was normal, u know<br>
+anyway, let´s go to the juicy part <b>traumas</b></p>
+</body>
